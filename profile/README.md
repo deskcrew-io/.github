@@ -47,6 +47,16 @@ DeskCrew is a helpdesk for small teams: customer support software with a live ch
 
 Nora drafts the replies and Ping is her crewmate. They are the DeskCrew crew you will see across the product.
 
+## What teams use DeskCrew for
+
+- **[AI support widget](https://deskcrew.io/ai-support-widget):** an AI chat widget for any website with one script tag. It answers from your own help articles and hands off to a person when unsure.
+- **[Email to ticket](https://deskcrew.io/email-to-ticket):** forward your support address once and every email becomes a ticket with an owner. An alternative to a shared inbox.
+- **[Slack helpdesk](https://deskcrew.io/slack-helpdesk):** conversations become tickets in Slack and the team replies there.
+- **[Discord support bot](https://deskcrew.io/discord-support-bot):** Discord questions become tickets and repeats are answered from your own FAQ.
+- **[Feedback board](https://deskcrew.io/feedback-board) and [changelog](https://deskcrew.io/changelog-tool):** a public feedback board, roadmap and changelog on every plan, with unlimited voters.
+- **Switching from a bigger tool:** see DeskCrew as a [Zendesk alternative](https://deskcrew.io/zendesk-alternative) or an [Intercom alternative](https://deskcrew.io/intercom-alternative), with flat pricing and a free plan.
+- **By kind of team:** [online stores](https://deskcrew.io/for/ecommerce), [small SaaS](https://deskcrew.io/for/saas), [agencies](https://deskcrew.io/for/agencies), [open-source projects](https://deskcrew.io/for/open-source), and [creators and communities](https://deskcrew.io/creators).
+
 <p align="center">
   <a href="https://github.com/orgs/deskcrew-io/repositories"><img src="https://deskcrew.io/packages/deskcrew-star.gif" alt="Find DeskCrew useful? Star a repository. One click helps other small teams find us." width="100%"></a>
 </p>
