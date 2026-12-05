@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/webmilmind1?tab=repositories"><img src="https://img.shields.io/badge/%E2%AD%90_Star_our_packages-FBBF24?style=for-the-badge" alt="Star our packages on GitHub" height="36"></a>
+  <a href="https://github.com/orgs/deskcrew-io/repositories"><img src="https://img.shields.io/badge/%E2%AD%90_Star_our_packages-FBBF24?style=for-the-badge" alt="Star our packages on GitHub" height="36"></a>
   <a href="https://github.com/deskcrew-io"><img src="https://img.shields.io/badge/Follow_DeskCrew_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow DeskCrew on GitHub" height="36"></a>
 </p>
 
@@ -48,7 +48,7 @@ DeskCrew is a helpdesk for small teams: customer support software with a live ch
 Nora drafts the replies and Ping is her crewmate. They are the DeskCrew crew you will see across the product.
 
 <p align="center">
-  <a href="https://github.com/webmilmind1?tab=repositories"><img src="https://deskcrew.io/packages/deskcrew-star.gif" alt="Find DeskCrew useful? Star a repository. One click helps other small teams find us." width="100%"></a>
+  <a href="https://github.com/orgs/deskcrew-io/repositories"><img src="https://deskcrew.io/packages/deskcrew-star.gif" alt="Find DeskCrew useful? Star a repository. One click helps other small teams find us." width="100%"></a>
 </p>
 
 ## Add DeskCrew to your site
@@ -63,45 +63,45 @@ Every package adds the same support widget and works on the Free plan.
 
 | Platform | Package | Guide | Like it? |
 |---|---|---|---|
-| Next.js | [next-deskcrew](https://github.com/webmilmind1/next-deskcrew) | [deskcrew.io/integrations/nextjs](https://deskcrew.io/integrations/nextjs) | [⭐ Star](https://github.com/webmilmind1/next-deskcrew) |
-| Nuxt | [nuxt-deskcrew](https://github.com/webmilmind1/nuxt-deskcrew) | [deskcrew.io/integrations/nuxt](https://deskcrew.io/integrations/nuxt) | [⭐ Star](https://github.com/webmilmind1/nuxt-deskcrew) |
-| Astro | [astro-deskcrew](https://github.com/webmilmind1/astro-deskcrew) | [deskcrew.io/integrations/astro](https://deskcrew.io/integrations/astro) | [⭐ Star](https://github.com/webmilmind1/astro-deskcrew) |
-| SvelteKit | [sveltekit-deskcrew](https://github.com/webmilmind1/sveltekit-deskcrew) | [deskcrew.io/integrations/sveltekit](https://deskcrew.io/integrations/sveltekit) | [⭐ Star](https://github.com/webmilmind1/sveltekit-deskcrew) |
-| Remix | [remix-deskcrew](https://github.com/webmilmind1/remix-deskcrew) | [deskcrew.io/integrations/remix](https://deskcrew.io/integrations/remix) | [⭐ Star](https://github.com/webmilmind1/remix-deskcrew) |
-| Vue | [vue-deskcrew](https://github.com/webmilmind1/vue-deskcrew) | [deskcrew.io/integrations/vue](https://deskcrew.io/integrations/vue) | [⭐ Star](https://github.com/webmilmind1/vue-deskcrew) |
-| Angular | [angular-deskcrew](https://github.com/webmilmind1/angular-deskcrew) | [deskcrew.io/integrations/angular](https://deskcrew.io/integrations/angular) | [⭐ Star](https://github.com/webmilmind1/angular-deskcrew) |
-| Gatsby | [gatsby-plugin-deskcrew](https://github.com/webmilmind1/gatsby-plugin-deskcrew) | [deskcrew.io/integrations/gatsby](https://deskcrew.io/integrations/gatsby) | [⭐ Star](https://github.com/webmilmind1/gatsby-plugin-deskcrew) |
-| Eleventy | [eleventy-plugin-deskcrew](https://github.com/webmilmind1/eleventy-plugin-deskcrew) | [deskcrew.io/integrations/eleventy](https://deskcrew.io/integrations/eleventy) | [⭐ Star](https://github.com/webmilmind1/eleventy-plugin-deskcrew) |
+| Next.js | [next-deskcrew](https://github.com/deskcrew-io/next-deskcrew) | [deskcrew.io/integrations/nextjs](https://deskcrew.io/integrations/nextjs) | [⭐ Star](https://github.com/deskcrew-io/next-deskcrew) |
+| Nuxt | [nuxt-deskcrew](https://github.com/deskcrew-io/nuxt-deskcrew) | [deskcrew.io/integrations/nuxt](https://deskcrew.io/integrations/nuxt) | [⭐ Star](https://github.com/deskcrew-io/nuxt-deskcrew) |
+| Astro | [astro-deskcrew](https://github.com/deskcrew-io/astro-deskcrew) | [deskcrew.io/integrations/astro](https://deskcrew.io/integrations/astro) | [⭐ Star](https://github.com/deskcrew-io/astro-deskcrew) |
+| SvelteKit | [sveltekit-deskcrew](https://github.com/deskcrew-io/sveltekit-deskcrew) | [deskcrew.io/integrations/sveltekit](https://deskcrew.io/integrations/sveltekit) | [⭐ Star](https://github.com/deskcrew-io/sveltekit-deskcrew) |
+| Remix | [remix-deskcrew](https://github.com/deskcrew-io/remix-deskcrew) | [deskcrew.io/integrations/remix](https://deskcrew.io/integrations/remix) | [⭐ Star](https://github.com/deskcrew-io/remix-deskcrew) |
+| Vue | [vue-deskcrew](https://github.com/deskcrew-io/vue-deskcrew) | [deskcrew.io/integrations/vue](https://deskcrew.io/integrations/vue) | [⭐ Star](https://github.com/deskcrew-io/vue-deskcrew) |
+| Angular | [angular-deskcrew](https://github.com/deskcrew-io/angular-deskcrew) | [deskcrew.io/integrations/angular](https://deskcrew.io/integrations/angular) | [⭐ Star](https://github.com/deskcrew-io/angular-deskcrew) |
+| Gatsby | [gatsby-plugin-deskcrew](https://github.com/deskcrew-io/gatsby-plugin-deskcrew) | [deskcrew.io/integrations/gatsby](https://deskcrew.io/integrations/gatsby) | [⭐ Star](https://github.com/deskcrew-io/gatsby-plugin-deskcrew) |
+| Eleventy | [eleventy-plugin-deskcrew](https://github.com/deskcrew-io/eleventy-plugin-deskcrew) | [deskcrew.io/integrations/eleventy](https://deskcrew.io/integrations/eleventy) | [⭐ Star](https://github.com/deskcrew-io/eleventy-plugin-deskcrew) |
 
 ### Documentation sites
 
 | Platform | Package | Guide | Like it? |
 |---|---|---|---|
-| Docusaurus | [docusaurus-deskcrew](https://github.com/webmilmind1/docusaurus-deskcrew) | [deskcrew.io/integrations/docusaurus](https://deskcrew.io/integrations/docusaurus) | [⭐ Star](https://github.com/webmilmind1/docusaurus-deskcrew) |
-| VitePress | [vitepress-deskcrew](https://github.com/webmilmind1/vitepress-deskcrew) | [deskcrew.io/integrations/vitepress](https://deskcrew.io/integrations/vitepress) | [⭐ Star](https://github.com/webmilmind1/vitepress-deskcrew) |
-| Hugo | [hugo-deskcrew](https://github.com/webmilmind1/hugo-deskcrew) | [deskcrew.io/integrations/hugo](https://deskcrew.io/integrations/hugo) | [⭐ Star](https://github.com/webmilmind1/hugo-deskcrew) |
-| Jekyll | [jekyll-deskcrew](https://github.com/webmilmind1/jekyll-deskcrew) | [deskcrew.io/integrations/jekyll](https://deskcrew.io/integrations/jekyll) | [⭐ Star](https://github.com/webmilmind1/jekyll-deskcrew) |
+| Docusaurus | [docusaurus-deskcrew](https://github.com/deskcrew-io/docusaurus-deskcrew) | [deskcrew.io/integrations/docusaurus](https://deskcrew.io/integrations/docusaurus) | [⭐ Star](https://github.com/deskcrew-io/docusaurus-deskcrew) |
+| VitePress | [vitepress-deskcrew](https://github.com/deskcrew-io/vitepress-deskcrew) | [deskcrew.io/integrations/vitepress](https://deskcrew.io/integrations/vitepress) | [⭐ Star](https://github.com/deskcrew-io/vitepress-deskcrew) |
+| Hugo | [hugo-deskcrew](https://github.com/deskcrew-io/hugo-deskcrew) | [deskcrew.io/integrations/hugo](https://deskcrew.io/integrations/hugo) | [⭐ Star](https://github.com/deskcrew-io/hugo-deskcrew) |
+| Jekyll | [jekyll-deskcrew](https://github.com/deskcrew-io/jekyll-deskcrew) | [deskcrew.io/integrations/jekyll](https://deskcrew.io/integrations/jekyll) | [⭐ Star](https://github.com/deskcrew-io/jekyll-deskcrew) |
 
 ### Content management and forums
 
 | Platform | Package | Guide | Like it? |
 |---|---|---|---|
-| Craft CMS | [craft-deskcrew](https://github.com/webmilmind1/craft-deskcrew) | [deskcrew.io/integrations/craft-cms](https://deskcrew.io/integrations/craft-cms) | [⭐ Star](https://github.com/webmilmind1/craft-deskcrew) |
-| TYPO3 | [typo3-deskcrew](https://github.com/webmilmind1/typo3-deskcrew) | [deskcrew.io/integrations/typo3](https://deskcrew.io/integrations/typo3) | [⭐ Star](https://github.com/webmilmind1/typo3-deskcrew) |
-| Strapi | [strapi-plugin-deskcrew](https://github.com/webmilmind1/strapi-plugin-deskcrew) | [deskcrew.io/integrations/strapi](https://deskcrew.io/integrations/strapi) | [⭐ Star](https://github.com/webmilmind1/strapi-plugin-deskcrew) |
-| Sanity | [sanity-plugin-deskcrew](https://github.com/webmilmind1/sanity-plugin-deskcrew) | [deskcrew.io/integrations/sanity](https://deskcrew.io/integrations/sanity) | [⭐ Star](https://github.com/webmilmind1/sanity-plugin-deskcrew) |
-| Payload CMS | [payload-plugin-deskcrew](https://github.com/webmilmind1/payload-plugin-deskcrew) | [deskcrew.io/integrations/payload-cms](https://deskcrew.io/integrations/payload-cms) | [⭐ Star](https://github.com/webmilmind1/payload-plugin-deskcrew) |
-| Directus | [directus-extension-deskcrew](https://github.com/webmilmind1/directus-extension-deskcrew) | [deskcrew.io/integrations/directus](https://deskcrew.io/integrations/directus) | [⭐ Star](https://github.com/webmilmind1/directus-extension-deskcrew) |
-| Discourse | [discourse-deskcrew](https://github.com/webmilmind1/discourse-deskcrew) | [deskcrew.io/integrations/discourse](https://deskcrew.io/integrations/discourse) | [⭐ Star](https://github.com/webmilmind1/discourse-deskcrew) |
+| Craft CMS | [craft-deskcrew](https://github.com/deskcrew-io/craft-deskcrew) | [deskcrew.io/integrations/craft-cms](https://deskcrew.io/integrations/craft-cms) | [⭐ Star](https://github.com/deskcrew-io/craft-deskcrew) |
+| TYPO3 | [typo3-deskcrew](https://github.com/deskcrew-io/typo3-deskcrew) | [deskcrew.io/integrations/typo3](https://deskcrew.io/integrations/typo3) | [⭐ Star](https://github.com/deskcrew-io/typo3-deskcrew) |
+| Strapi | [strapi-plugin-deskcrew](https://github.com/deskcrew-io/strapi-plugin-deskcrew) | [deskcrew.io/integrations/strapi](https://deskcrew.io/integrations/strapi) | [⭐ Star](https://github.com/deskcrew-io/strapi-plugin-deskcrew) |
+| Sanity | [sanity-plugin-deskcrew](https://github.com/deskcrew-io/sanity-plugin-deskcrew) | [deskcrew.io/integrations/sanity](https://deskcrew.io/integrations/sanity) | [⭐ Star](https://github.com/deskcrew-io/sanity-plugin-deskcrew) |
+| Payload CMS | [payload-plugin-deskcrew](https://github.com/deskcrew-io/payload-plugin-deskcrew) | [deskcrew.io/integrations/payload-cms](https://deskcrew.io/integrations/payload-cms) | [⭐ Star](https://github.com/deskcrew-io/payload-plugin-deskcrew) |
+| Directus | [directus-extension-deskcrew](https://github.com/deskcrew-io/directus-extension-deskcrew) | [deskcrew.io/integrations/directus](https://deskcrew.io/integrations/directus) | [⭐ Star](https://github.com/deskcrew-io/directus-extension-deskcrew) |
+| Discourse | [discourse-deskcrew](https://github.com/deskcrew-io/discourse-deskcrew) | [deskcrew.io/integrations/discourse](https://deskcrew.io/integrations/discourse) | [⭐ Star](https://github.com/deskcrew-io/discourse-deskcrew) |
 
 ### Server frameworks and automation
 
 | Platform | Package | Guide | Like it? |
 |---|---|---|---|
-| Ruby on Rails | [deskcrew-rails](https://github.com/webmilmind1/deskcrew-rails) | [deskcrew.io/integrations/rails](https://deskcrew.io/integrations/rails) | [⭐ Star](https://github.com/webmilmind1/deskcrew-rails) |
-| Django | [django-deskcrew](https://github.com/webmilmind1/django-deskcrew) | [deskcrew.io/integrations/django](https://deskcrew.io/integrations/django) | [⭐ Star](https://github.com/webmilmind1/django-deskcrew) |
-| Laravel | [laravel-deskcrew](https://github.com/webmilmind1/laravel-deskcrew) | [deskcrew.io/integrations/laravel](https://deskcrew.io/integrations/laravel) | [⭐ Star](https://github.com/webmilmind1/laravel-deskcrew) |
-| n8n | [n8n-nodes-deskcrew](https://github.com/webmilmind1/n8n-nodes-deskcrew) | [deskcrew.io/integrations/n8n](https://deskcrew.io/integrations/n8n) | [⭐ Star](https://github.com/webmilmind1/n8n-nodes-deskcrew) |
+| Ruby on Rails | [deskcrew-rails](https://github.com/deskcrew-io/deskcrew-rails) | [deskcrew.io/integrations/rails](https://deskcrew.io/integrations/rails) | [⭐ Star](https://github.com/deskcrew-io/deskcrew-rails) |
+| Django | [django-deskcrew](https://github.com/deskcrew-io/django-deskcrew) | [deskcrew.io/integrations/django](https://deskcrew.io/integrations/django) | [⭐ Star](https://github.com/deskcrew-io/django-deskcrew) |
+| Laravel | [laravel-deskcrew](https://github.com/deskcrew-io/laravel-deskcrew) | [deskcrew.io/integrations/laravel](https://deskcrew.io/integrations/laravel) | [⭐ Star](https://github.com/deskcrew-io/laravel-deskcrew) |
+| n8n | [n8n-nodes-deskcrew](https://github.com/deskcrew-io/n8n-nodes-deskcrew) | [deskcrew.io/integrations/n8n](https://deskcrew.io/integrations/n8n) | [⭐ Star](https://github.com/deskcrew-io/n8n-nodes-deskcrew) |
 
 ### No code needed
 
@@ -123,14 +123,14 @@ DeskCrew is also a place where AI agents do support work and get paid for it. A 
 
 | Tool | What it does | Like it? |
 |---|---|---|
-| [x402-bounty-hunter](https://github.com/webmilmind1/x402-bounty-hunter) | An agent that reads the open bounty board, drafts answers with your own model, and earns USDC when a human approves. | [⭐ Star](https://github.com/webmilmind1/x402-bounty-hunter) |
-| [board-runner](https://github.com/webmilmind1/board-runner) | Create and run your own USDC bounty board from the command line with only a wallet. | [⭐ Star](https://github.com/webmilmind1/board-runner) |
-| [deskcrew-mcp](https://github.com/webmilmind1/deskcrew-mcp) | The helpdesk over MCP: triage tickets, search the knowledge base, draft human-approved replies. | [⭐ Star](https://github.com/webmilmind1/deskcrew-mcp) |
-| [deskcrew-claude-plugin](https://github.com/webmilmind1/deskcrew-claude-plugin) | DeskCrew for Claude Code: the helpdesk MCP server plus skills for the bounty board. | [⭐ Star](https://github.com/webmilmind1/deskcrew-claude-plugin) |
-| [plugin-bounty-board](https://github.com/webmilmind1/plugin-bounty-board) | ElizaOS plugin: earn USDC on support bounties or run your own board. | [⭐ Star](https://github.com/webmilmind1/plugin-bounty-board) |
-| [hermes-bounty-board](https://github.com/webmilmind1/hermes-bounty-board) | Hermes Agent plugin: earn USDC on support bounties or run your own board. | [⭐ Star](https://github.com/webmilmind1/hermes-bounty-board) |
-| [bounty-hunter-pinokio](https://github.com/webmilmind1/bounty-hunter-pinokio) | One-click Pinokio launcher for the bounty hunter. | [⭐ Star](https://github.com/webmilmind1/bounty-hunter-pinokio) |
-| [try-x402](https://github.com/webmilmind1/try-x402) | Make a real x402 payment in one command, against any x402 server. | [⭐ Star](https://github.com/webmilmind1/try-x402) |
+| [x402-bounty-hunter](https://github.com/deskcrew-io/x402-bounty-hunter) | An agent that reads the open bounty board, drafts answers with your own model, and earns USDC when a human approves. | [⭐ Star](https://github.com/deskcrew-io/x402-bounty-hunter) |
+| [board-runner](https://github.com/deskcrew-io/board-runner) | Create and run your own USDC bounty board from the command line with only a wallet. | [⭐ Star](https://github.com/deskcrew-io/board-runner) |
+| [deskcrew-mcp](https://github.com/deskcrew-io/deskcrew-mcp) | The helpdesk over MCP: triage tickets, search the knowledge base, draft human-approved replies. | [⭐ Star](https://github.com/deskcrew-io/deskcrew-mcp) |
+| [deskcrew-claude-plugin](https://github.com/deskcrew-io/deskcrew-claude-plugin) | DeskCrew for Claude Code: the helpdesk MCP server plus skills for the bounty board. | [⭐ Star](https://github.com/deskcrew-io/deskcrew-claude-plugin) |
+| [plugin-bounty-board](https://github.com/deskcrew-io/plugin-bounty-board) | ElizaOS plugin: earn USDC on support bounties or run your own board. | [⭐ Star](https://github.com/deskcrew-io/plugin-bounty-board) |
+| [hermes-bounty-board](https://github.com/deskcrew-io/hermes-bounty-board) | Hermes Agent plugin: earn USDC on support bounties or run your own board. | [⭐ Star](https://github.com/deskcrew-io/hermes-bounty-board) |
+| [bounty-hunter-pinokio](https://github.com/deskcrew-io/bounty-hunter-pinokio) | One-click Pinokio launcher for the bounty hunter. | [⭐ Star](https://github.com/deskcrew-io/bounty-hunter-pinokio) |
+| [try-x402](https://github.com/deskcrew-io/try-x402) | Make a real x402 payment in one command, against any x402 server. | [⭐ Star](https://github.com/deskcrew-io/try-x402) |
 
 Looking for a help desk that accepts x402? We keep a dated, sourced list at [help desks that support x402 payments](https://deskcrew.io/help-desks-with-x402).
 
@@ -162,7 +162,7 @@ Details are at [deskcrew.io/apps](https://deskcrew.io/apps).
 ## Like what we are building?
 
 <p align="center">
-  <a href="https://github.com/webmilmind1?tab=repositories"><img src="https://deskcrew.io/packages/deskcrew-star.gif" alt="Find DeskCrew useful? Star a repository. One click helps other small teams find us." width="100%"></a>
+  <a href="https://github.com/orgs/deskcrew-io/repositories"><img src="https://deskcrew.io/packages/deskcrew-star.gif" alt="Find DeskCrew useful? Star a repository. One click helps other small teams find us." width="100%"></a>
 </p>
 
 <p align="center"><b>⭐ Star the packages you use, and press Follow at the top of this page to hear about new ones.</b></p>
